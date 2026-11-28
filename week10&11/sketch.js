@@ -209,7 +209,7 @@ function draw() {
       noFill();
       stroke(255, 100, 160);
       strokeWeight(2);
-      circle(cursorX, cursorY, 36);
+      circle(cursorX, cursorY, 40);
     }
   } else {
     wasClosed = false;
